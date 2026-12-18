@@ -1,0 +1,9 @@
+{
+  "name": "household-energy-mvp",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {"dev": "vite --host 127.0.0.1", "build": "tsc -b && vite build", "test": "vitest run"},
+  "dependencies": {"@hookform/resolvers": "latest", "react": "latest", "react-dom": "latest", "react-hook-form": "latest", "react-router-dom": "latest", "recharts": "latest", "zod": "latest"},
+  "devDependencies": {"@types/react": "latest", "@types/react-dom": "latest", "@vitejs/plugin-react": "latest", "typescript": "latest", "vite": "latest", "vitest": "latest"}
+}
